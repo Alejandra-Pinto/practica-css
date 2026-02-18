@@ -1,0 +1,113 @@
+/* ========== ESTILOS GENERALES ========== */
+
+/* Aplica estilos generales a toda la página */
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+/* Reduce el margen por defecto de los títulos y párrafos */
+h1, h2, p{
+    margin: 5px;
+}
+
+/* ========== ESPECIFICACIONES ENCABEZADO 1 ========== */
+
+/* Estilo para todos los h1 */
+h1{
+    color: #051358;
+    text-align: center;
+}
+
+/* ========== ESPECIFICACIONES ENCABEZADO 2 UNICO ========== */
+
+/* Estilo exclusivo para el elemento con id "enc2_1" */
+#enc2_1{
+    color: #051358;
+    font-size: 120%;
+}
+
+/* ========== HEADER ========== */
+
+/* Estilos para el encabezado de la página */
+header{
+    display: grid;
+    grid-template-columns: 20% 80%;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: #BDD7FF;
+}
+
+/* ========== CONTENIDO PRINCIPAL ========== */
+
+/* Estlos para el contenedor principal donde están las tarjetas */
+main{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px; 
+    padding: 15px;
+}
+
+/* ========== TARJETAS MÉDICOS ========== */
+
+/* Estilos generales para las tres tarjetas */
+.medico1, .medico2, .medico3{
+    border: 2px solid #8a8a8a;   
+    border-radius: 15px;
+    padding: 20px;
+    color: #22093b;
+}
+
+/* Estilo específico de la primera tarjeta */
+.medico1{
+    background-color: #f1cbe2;
+    text-align: left;
+}
+/* Estilo específico de la segunda tarjeta */
+.medico2{
+    background-color: #d7ceff;
+    text-align: center;
+}
+/* Estilo específico de la tercera tarjeta */
+.medico3{
+    background-color: #d7c7c7;
+    text-align: right;
+}
+
+/* ========== BOTÓN ========== */
+
+/* Estilo para el botón o contenedor del botón */
+.button-container{
+    background-color: #2e78d2;
+    color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border-color: #155bb2;
+    margin: 10px auto;
+    display: block; 
+}
+
+/* ========== FOOTER ========== */
+
+/* Estilos para el pie de página */
+footer{
+    background-color: #BDD7FF;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px;
+}
+
+/* ========== CENTRAR IMAGENES ========== */
+
+/* Centra las imágenes dentro de los div */
+header div,
+.medico1 div,
+.medico2 div,
+.medico3 div{
+    display: flex;
+    justify-content: center;
+}
